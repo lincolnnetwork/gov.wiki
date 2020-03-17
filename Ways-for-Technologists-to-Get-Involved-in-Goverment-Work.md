@@ -1,0 +1,57 @@
+The state and federal government requires the work of technologists more now than ever. From improving data reporting at the[  US Census](https://www.census.gov/data.html) to rebuilding the[  Federal Election Commission's](https://www.fec.gov/) website to make the website easier to use for journalists to report on goverment spending, many technological updates have occurred in various government agencies.
+
+Despite what one thinks, one does not have to become a government employee forever to get involved in Government technology work. In practice, there are quite a few options available for technologists who want to get involved in the government. Below are various technology initiatives from the city to federal level.
+
+# Local Government
+
+## Code for America
+
+Length:[  Depends](https://www.codeforamerica.org/join-us). There is a Code for America team that one can join, but they also provide links to other civic technology jobs. They do have a[  fellowship](https://www.codeforamerica.org/programs/fellowship/meet-the-fellows) program in various cities, which change every year, with each fellowship lasting a single year. Additionally, most of the members of Code for America are volunteers.
+
+Code for America is a non-profit founded by Jennifer Pahlka after realizing that technologists needed to get involved on the city level as well. The volunteer organization consists of 85 chapters across the country who work with their local governments on various civic technology initiatives.
+
+A list of all the Code for America brigades can be found[  here](https://brigade.codeforamerica.org/).  
+
+## Beta NYC
+
+Length: NA
+
+Beta NYC is a meetup group in the New York City focused on civic technology and open data within the city. They post meetups on the topic along with provide resources to the NYC government on various civic technology issues.
+
+Office of Civic Innovation (San Francisco)
+
+Length: Depends. Companies can[  partner](https://www.innovation.sfgov.org/partners) with the Office of Civic Innovation for a negotiated amount of time, where employees can do volunteer work for the office, in exchange for a way for the company to engage with the government and organize various events via the Office of Civic Innovation.
+
+# Federal Government
+
+## 18F
+
+Length: One to two years, with the option to extend up to four years
+
+18F is an office contained within the General Services Administration whose main rule is to work with other government agencies to fix their various technical problems along with improving how the government uses technology to serve the public.
+
+While 18F have offices in DC, New York, Chicago, and San Francisco, they are remote-first so one could be based in any part of the country while working for 18F.
+
+## US Digital Service
+
+Length: Two years, can be renewed once for a total of four years
+
+Launched in 2014 after the failure of Healthcare.gov, the United States Digital Service is a technology unit housed within the Executive Office of the President that provides technology consultation to various government agencies.
+
+The US Digital Service requires those who work for them to relocate to Washington D.C.
+
+## Presidential Innovation Fellows
+
+Length: Twelve months
+
+The program pairs technologists with high-ranking civil servants in various federal agencies. These fellows then act as entrepreneurs in residence to solve problems that the assigned federal agency may be having. Projects that fellows have worked on included various Open Data initiatives and code.gov.
+
+The Presidential Innovation Fellows Program requires its fellows to be based in Washington, D.C., for the duration of the fellowship.
+
+## TechCongress
+
+Length: Twelve Months
+
+Tech Congress a tech policy fellowship that partners technologists with members and committees in the house and senate to help them produce more informed tech policy. Fellows typically do work that a traditional staffer might do, except with a focus on technological issues like AI, data privacy, or cybersecurity.
+
+TechCongress requires its fellows to be in Washington D.C., for the duration of the fellowship, as the fellows are partnering with a congress persons D.C. office.
