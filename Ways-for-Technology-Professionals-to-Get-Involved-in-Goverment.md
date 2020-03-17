@@ -82,3 +82,7 @@ Eligibility requirements:
 Tech Congress a tech policy fellowship that partners technologists with members and committees in the house and senate to help them produce more informed tech policy. Fellows typically do work that a traditional staffer might do, except with a focus on technological issues like AI, data privacy, or cybersecurity.
 
 TechCongress requires its fellows to be in Washington D.C., for the duration of the fellowship, as the fellows are partnering with a congress persons D.C. office.
+
+## DARPA Program Managers
+
+https://www.darpa.mil/work-with-us/recruitment-information
