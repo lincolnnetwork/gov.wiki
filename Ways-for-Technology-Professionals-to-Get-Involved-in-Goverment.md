@@ -8,11 +8,21 @@ You don't have to become a government employee forever to get involved in govern
 
 ## CCST Science Fellows (California)
 
+Eligibility requirements: 
+
 https://ccst.us/ccst-science-fellows-program/
 
 ## Idaho Science & Technology Policy Fellowship
 
+Eligibility requirements: 
+
 https://www.uidaho.edu/president/direct-reports/mcclure-center/istpf
+
+## MOST Policy Fellows (Missouri)
+
+Eligibility requirements: 
+
+https://mostpolicyinitiative.org/fellows/
 
 ## Code for America
 
@@ -35,6 +45,8 @@ Length: Depends. Companies can[  partner](https://www.innovation.sfgov.org/partn
 # Federal Government
 
 ## AAAS Science & Technology Policy Fellowships
+
+Eligibility requirements: 
 
 https://www.aaas.org/programs/science-technology-policy-fellowships
 
@@ -65,6 +77,7 @@ The Presidential Innovation Fellows Program requires its fellows to be based in 
 ## TechCongress
 
 Length: Twelve Months
+Eligibility requirements: 
 
 Tech Congress a tech policy fellowship that partners technologists with members and committees in the house and senate to help them produce more informed tech policy. Fellows typically do work that a traditional staffer might do, except with a focus on technological issues like AI, data privacy, or cybersecurity.
 
