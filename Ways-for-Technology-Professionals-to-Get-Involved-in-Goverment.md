@@ -1,8 +1,18 @@
+# Want to Work for Uncle Sam?
+
 The state and federal government requires the work of technologists more now than ever. From improving data reporting at the[  US Census](https://www.census.gov/data.html) to rebuilding the[  Federal Election Commission's](https://www.fec.gov/) website to make the website easier to use for journalists to report on goverment spending, many technological updates have occurred in various government agencies.
 
-Despite what one thinks, one does not have to become a government employee forever to get involved in Government technology work. In practice, there are quite a few options available for technologists who want to get involved in the government. Below are various technology initiatives from the city to federal level.
+You don't have to become a government employee forever to get involved in government technology work. In practice, there are quite a few options available for technologists who want to get involved in the government. Below you can find a list of non-student technology fellowships and initiatives from the city to federal level.
 
 # Local Government
+
+## CCST Science Fellows (California)
+
+https://ccst.us/ccst-science-fellows-program/
+
+## Idaho Science & Technology Policy Fellowship
+
+https://www.uidaho.edu/president/direct-reports/mcclure-center/istpf
 
 ## Code for America
 
@@ -23,6 +33,10 @@ Office of Civic Innovation (San Francisco)
 Length: Depends. Companies can[  partner](https://www.innovation.sfgov.org/partners) with the Office of Civic Innovation for a negotiated amount of time, where employees can do volunteer work for the office, in exchange for a way for the company to engage with the government and organize various events via the Office of Civic Innovation.
 
 # Federal Government
+
+## AAAS Science & Technology Policy Fellowships
+
+https://www.aaas.org/programs/science-technology-policy-fellowships
 
 ## 18F
 
