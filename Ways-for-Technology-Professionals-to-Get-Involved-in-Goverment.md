@@ -1,4 +1,4 @@
-# Ways for Technology Professionals to Get Involved in Goverment
+# So You Want to Work for Uncle Sam?
 
 The state and federal government requires the work of technologists more now than ever. From improving data reporting at the[  US Census](https://www.census.gov/data.html) to rebuilding the[  Federal Election Commission's](https://www.fec.gov/) website to make the website easier to use for journalists to report on goverment spending, many technological updates have occurred in various government agencies.
 
