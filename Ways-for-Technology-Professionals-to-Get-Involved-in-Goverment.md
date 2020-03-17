@@ -83,6 +83,10 @@ Tech Congress a tech policy fellowship that partners technologists with members 
 
 TechCongress requires its fellows to be in Washington D.C., for the duration of the fellowship, as the fellows are partnering with a congress persons D.C. office.
 
+## ARPA-E Fellows
+
+https://arpa-e.energy.gov/?q=jobs#op-362645-arpae-fellows
+
 ## DARPA Program Managers
 
 https://www.darpa.mil/work-with-us/recruitment-information
