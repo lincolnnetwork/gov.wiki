@@ -8,25 +8,28 @@ You don't have to become a government employee forever to get involved in govern
 
 ## CCST Science Fellows (California)
 
-Eligibility requirements: 
+Length: 10 Months
+Eligibility requirements: A Ph.D in a STEM field (majority of the time), along with the eligibility to work full-time for a employer in the United States.  Registered lobbyist can't apply. 
 
 https://ccst.us/ccst-science-fellows-program/
 
 ## Idaho Science & Technology Policy Fellowship
 
-Eligibility requirements: 
+Eligibility requirements: Hold a Ph.D level science or social science degree, or a masters in engineering with three years of work experience. Relocation to Idaho. 
+Length: One Year
 
 https://www.uidaho.edu/president/direct-reports/mcclure-center/istpf
 
 ## MOST Policy Fellows (Missouri)
 
-Eligibility requirements: 
+Eligibility requirements: Hold a Ph.D in a STEM or a Medical Field by September 2020, and be willing to relocate to the University of Missouri. 
+Length: One year, with encouragement to new for a additional year.
 
 https://mostpolicyinitiative.org/fellows/
 
 ## Code for America
 
-Length:[  Depends](https://www.codeforamerica.org/join-us). There is a Code for America team that one can join, but they also provide links to other civic technology jobs. They do have a[  fellowship](https://www.codeforamerica.org/programs/fellowship/meet-the-fellows) program in various cities, which change every year, with each fellowship lasting a single year. Additionally, most of the members of Code for America are volunteers.
+Length:[Depends](https://www.codeforamerica.org/join-us). There is a Code for America team that one can join, but they also provide links to other civic technology jobs. They do have a[  fellowship](https://www.codeforamerica.org/programs/fellowship/meet-the-fellows) program in various cities, which change every year, with each fellowship lasting a single year. Additionally, most of the members of Code for America are volunteers.
 
 Code for America is a non-profit founded by Jennifer Pahlka after realizing that technologists needed to get involved on the city level as well. The volunteer organization consists of 85 chapters across the country who work with their local governments on various civic technology initiatives.
 
@@ -85,12 +88,16 @@ Tech Congress a tech policy fellowship that partners technologists with members 
 TechCongress requires its fellows to be in Washington D.C., for the duration of the fellowship, as the fellows are partnering with a congress persons D.C. office.
 
 ## ARPA-E Fellows
-
-https://arpa-e.energy.gov/?q=jobs#op-362645-arpae-fellows
-https://arpa-e.energy.gov/arpa-e-site-page/job-opportunities#op-383858-fellows-spring-2020
-## DARPA Program Managers
-
 Length: Two Years
 Eligibility Requirements:  A STEM Ph.D. along with US Citizenship and the willingness to relocate to the ARPA-E headquarters in D.C. 
 
+
+https://arpa-e.energy.gov/?q=jobs#op-362645-arpae-fellows
+
+https://arpa-e.energy.gov/arpa-e-site-page/job-opportunities#op-383858-fellows-spring-2020
+## DARPA Program Managers
+Length: 3 to 5 years
+Eligibility:  Required to be a U.S Citizen, along with a thorough background check. 
 https://www.darpa.mil/work-with-us/recruitment-information
+
+https://www.darpa.mil/work-with-us/new-program-managers
