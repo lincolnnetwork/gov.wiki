@@ -46,7 +46,8 @@ Length: Depends. Companies can[  partner](https://www.innovation.sfgov.org/partn
 
 ## AAAS Science & Technology Policy Fellowships
 
-Eligibility requirements: 
+Eligibility requirements: Relocation to D.C., a Ph.D in a STEM field, along with potentially a security clearance if a fellow of certain departments in D.C..  
+Length: 12 Months
 
 https://www.aaas.org/programs/science-technology-policy-fellowships
 
@@ -86,7 +87,10 @@ TechCongress requires its fellows to be in Washington D.C., for the duration of 
 ## ARPA-E Fellows
 
 https://arpa-e.energy.gov/?q=jobs#op-362645-arpae-fellows
-
+https://arpa-e.energy.gov/arpa-e-site-page/job-opportunities#op-383858-fellows-spring-2020
 ## DARPA Program Managers
+
+Length: Two Years
+Eligibility Requirements:  A STEM Ph.D. along with US Citizenship and the willingness to relocate to the ARPA-E headquarters in D.C. 
 
 https://www.darpa.mil/work-with-us/recruitment-information
