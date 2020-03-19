@@ -1,4 +1,4 @@
-# Useful Tech Companies in Covid-19
+# How the Tech Industry Has Mobilized to Respond to COVID 19
 ## Social
 * FaceBook
 * Twitter
