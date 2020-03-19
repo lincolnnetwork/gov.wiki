@@ -15,13 +15,28 @@ https://www.aaas.org/programs/science-technology-policy-fellowships
 
 ## 18F
 
-Length: One to two years, with the option to extend up to four years
+**Length:** One to two years, with the option to extend up to four years.
+**Entity:**
+**Eligibility:** Be a U.S Citizenship with several years of experience. Application requires a government required resume.   
+**Compensation:** $90,000 to $130,000. Depends on federal pay structure. 
+**Link:** https://18f.gsa.gov/join/
 
 18F is an office contained within the General Services Administration whose main rule is to work with other government agencies to fix their various technical problems along with improving how the government uses technology to serve the public.
 
 While 18F have offices in DC, New York, Chicago, and San Francisco, they are remote-first so one could be based in any part of the country while working for 18F.
 
 ## US Digital Service
+
+**Length:** Two years, can be renewed once for a total of four years
+
+**Entity:** General Services Administrations 
+
+**Eligibility:** Be an American citizen with several years of work experience. 
+
+**Compensation:** $100,000 - $160,000
+
+**Link:** https://usds.gov/apply
+
 
 Length: Two years, can be renewed once for a total of four years
 
@@ -31,7 +46,15 @@ The US Digital Service requires those who work for them to relocate to Washingto
 
 ## Presidential Innovation Fellows
 
-Length: Twelve months
+**Length:** Twelve months
+
+**Entity:** Various federal government agencies. 
+
+**Eligibility:** Ability to work in a modern technical, design and product environment and the ability to work in the United States. 
+
+**Compensation:** $142,701
+
+**Link:** https://presidentialinnovationfellows.gov/
 
 The program pairs technologists with high-ranking civil servants in various federal agencies. These fellows then act as entrepreneurs in residence to solve problems that the assigned federal agency may be having. Projects that fellows have worked on included various Open Data initiatives and code.gov.
 
@@ -39,24 +62,42 @@ The Presidential Innovation Fellows Program requires its fellows to be based in 
 
 ## TechCongress
 
-Length: Twelve Months
-Eligibility requirements: 
+**Length:** Twelve Months
 
-Tech Congress a tech policy fellowship that partners technologists with members and committees in the house and senate to help them produce more informed tech policy. Fellows typically do work that a traditional staffer might do, except with a focus on technological issues like AI, data privacy, or cybersecurity.
+**Entity:** Legislative Branch of Congress (House and Senate)
 
-TechCongress requires its fellows to be in Washington D.C., for the duration of the fellowship, as the fellows are partnering with a congress persons D.C. office.
+**Eligibility:** Tech Congress a tech policy fellowship that partners technologists with members and committees in the house and senate to help them produce more informed tech policy. Fellows typically do work that a traditional staffer might do, except with a focus on technological issues like AI, data privacy, or cybersecurity.
+
+**Compensation:** 
+
+**Link:** https://www.techcongress.io/
+
 
 ## ARPA-E Fellows
-Length: Two Years
-Eligibility Requirements:  A STEM Ph.D. along with US Citizenship and the willingness to relocate to the ARPA-E headquarters in D.C. 
+**Length:** Two Years 
+
+**Entity:** ARPA-E
+
+**Eligibility:** A STEM Ph.D. along with US Citizenship and the willingness to relocate to the ARPA-E headquarters in D.C. 
+
+**Compensation:** $80,000
+
+**Link:** https://arpa-e.energy.gov/arpa-e-site-page/job-opportunities#op-383858-fellows-spring-2020
 
 
-https://arpa-e.energy.gov/?q=jobs#op-362645-arpae-fellows
-
-https://arpa-e.energy.gov/arpa-e-site-page/job-opportunities#op-383858-fellows-spring-2020
 ## DARPA Program Managers
-Length: 3 to 5 years
-Eligibility:  Required to be a U.S Citizen, along with a thorough background check. 
+
+**Length:** 3 to 5 years.
+
+**Entity:** DARPA
+
+**Eligibility:**  Required to be a U.S Citizen, along with a thorough background check. 
+
+**Compensation:** $87,000 - $164,000
+
+**Link:** https://www.darpa.mil/work-with-us/new-program-managers
+
+
 https://www.darpa.mil/work-with-us/recruitment-information
 
 https://www.darpa.mil/work-with-us/new-program-managers
