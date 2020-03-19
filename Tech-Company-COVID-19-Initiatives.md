@@ -8,7 +8,7 @@
 * Zoom
 * Google / Verily 
     * Project baseline (COVID-19)
-    * Google's response to COVID-19 
+    * [Google's response to COVID-19] (https://blog.google/inside-google/company-announcements/googles-response-covid-19/) 
 * Microsoft (Teams)
     * Slack and Microsoft fight for millions of remote workers
     * Responding to COVID-19 
@@ -18,10 +18,11 @@
 * Verizon
     * 3/18 Update
     * https://www.lightreading.com/4g-3g-wifi/verizon-to-use-spectrum-connected-to-dish-for-covid-19-traffic-surge/d/d-id/758328?
-
+    * [Verizon Taps into Extra Spectrum](https://www.multichannel.com/news/verizon-taps-into-extra-spectrum)
+    * [With internet demand surging, Verizon gets emergency capacity] (https://www.latimes.com/entertainment-arts/business/story/2020-03-18/verizon-additional-spectrum-coronavirus-crisis)
 
 * AT&T
-    * What AT&T is doing to help prevent the spread of Coronavirus, COVID-19 
+    * [What AT&T is doing to help prevent the spread of Coronavirus, COVID-19] (https://about.att.com/pages/COVID-19.html) 
 
 
 ## Consumer
