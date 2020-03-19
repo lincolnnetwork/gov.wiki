@@ -4,52 +4,6 @@ The state and federal government requires the work of technologists more now tha
 
 You don't have to become a government employee forever to get involved in government technology work. In practice, there are quite a few options available for technologists who want to get involved in the government. Below you can find a list of non-student technology fellowships and initiatives from the city to federal level.
 
-# Local Government
-
-## CCST Science Fellows (California)
-
-**Length:** 10 months.
-
-**Entity:** California legislature or executive branch.
-
-**Eligibility:** Ph.D. in a STEM field (majority of the time), along with the eligibility to work full-time for a employer in the United States.  Registered lobbyist can't apply. 
-
-**Compensation:** $50,000 plus benefits and relocation.
-
-**Link:** https://ccst.us/ccst-science-fellows-program/
-
-## Idaho Science & Technology Policy Fellowship
-
-Eligibility requirements: Hold a Ph.D level science or social science degree, or a masters in engineering with three years of work experience. Relocation to Idaho. 
-Length: One Year
-
-https://www.uidaho.edu/president/direct-reports/mcclure-center/istpf
-
-## MOST Policy Fellows (Missouri)
-
-Eligibility requirements: Hold a Ph.D in a STEM or a Medical Field by September 2020, and be willing to relocate to the University of Missouri. 
-Length: One year, with encouragement to new for a additional year.
-
-https://mostpolicyinitiative.org/fellows/
-
-## Code for America
-
-Length:[Depends](https://www.codeforamerica.org/join-us). There is a Code for America team that one can join, but they also provide links to other civic technology jobs. They do have a[  fellowship](https://www.codeforamerica.org/programs/fellowship/meet-the-fellows) program in various cities, which change every year, with each fellowship lasting a single year. Additionally, most of the members of Code for America are volunteers.
-
-Code for America is a non-profit founded by Jennifer Pahlka after realizing that technologists needed to get involved on the city level as well. The volunteer organization consists of 85 chapters across the country who work with their local governments on various civic technology initiatives.
-
-A list of all the Code for America brigades can be found[  here](https://brigade.codeforamerica.org/).  
-
-## Beta NYC
-
-Length: NA
-
-Beta NYC is a meetup group in the New York City focused on civic technology and open data within the city. They post meetups on the topic along with provide resources to the NYC government on various civic technology issues.
-
-Office of Civic Innovation (San Francisco)
-
-Length: Depends. Companies can[  partner](https://www.innovation.sfgov.org/partners) with the Office of Civic Innovation for a negotiated amount of time, where employees can do volunteer work for the office, in exchange for a way for the company to engage with the government and organize various events via the Office of Civic Innovation.
-
 # Federal Government
 
 ## AAAS Science & Technology Policy Fellowships
@@ -106,3 +60,49 @@ Eligibility:  Required to be a U.S Citizen, along with a thorough background che
 https://www.darpa.mil/work-with-us/recruitment-information
 
 https://www.darpa.mil/work-with-us/new-program-managers
+
+# Local Government
+
+## CCST Science Fellows (California)
+
+**Length:** 10 months.
+
+**Entity:** California legislature or executive branch.
+
+**Eligibility:** Ph.D. in a STEM field (majority of the time), along with the eligibility to work full-time for a employer in the United States.  Registered lobbyist can't apply. 
+
+**Compensation:** $50,000 plus benefits and relocation.
+
+**Link:** https://ccst.us/ccst-science-fellows-program/
+
+## Idaho Science & Technology Policy Fellowship
+
+Eligibility requirements: Hold a Ph.D level science or social science degree, or a masters in engineering with three years of work experience. Relocation to Idaho. 
+Length: One Year
+
+https://www.uidaho.edu/president/direct-reports/mcclure-center/istpf
+
+## MOST Policy Fellows (Missouri)
+
+Eligibility requirements: Hold a Ph.D in a STEM or a Medical Field by September 2020, and be willing to relocate to the University of Missouri. 
+Length: One year, with encouragement to new for a additional year.
+
+https://mostpolicyinitiative.org/fellows/
+
+## Code for America
+
+Length:[Depends](https://www.codeforamerica.org/join-us). There is a Code for America team that one can join, but they also provide links to other civic technology jobs. They do have a[  fellowship](https://www.codeforamerica.org/programs/fellowship/meet-the-fellows) program in various cities, which change every year, with each fellowship lasting a single year. Additionally, most of the members of Code for America are volunteers.
+
+Code for America is a non-profit founded by Jennifer Pahlka after realizing that technologists needed to get involved on the city level as well. The volunteer organization consists of 85 chapters across the country who work with their local governments on various civic technology initiatives.
+
+A list of all the Code for America brigades can be found[  here](https://brigade.codeforamerica.org/).  
+
+## Beta NYC
+
+Length: NA
+
+Beta NYC is a meetup group in the New York City focused on civic technology and open data within the city. They post meetups on the topic along with provide resources to the NYC government on various civic technology issues.
+
+Office of Civic Innovation (San Francisco)
+
+Length: Depends. Companies can[  partner](https://www.innovation.sfgov.org/partners) with the Office of Civic Innovation for a negotiated amount of time, where employees can do volunteer work for the office, in exchange for a way for the company to engage with the government and organize various events via the Office of Civic Innovation.
