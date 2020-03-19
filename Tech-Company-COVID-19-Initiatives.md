@@ -1,4 +1,4 @@
-# How the Tech Industry Has Mobilized to Respond to COVID 19
+# How the Tech Industry Has Mobilized to Respond to the Pandemic
 ## Social
 * FaceBook
 * Twitter
