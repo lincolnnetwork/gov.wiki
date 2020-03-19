@@ -77,19 +77,34 @@ https://www.darpa.mil/work-with-us/new-program-managers
 
 ## Idaho Science & Technology Policy Fellowship
 
-Eligibility requirements: Hold a Ph.D level science or social science degree, or a masters in engineering with three years of work experience. Relocation to Idaho. 
+**Length:** Up to $100,000
+
+**Entity:** U of I, Boise State University and Idaho State University
+
+**Eligibility:** Hold a Ph.D level science or social science degree, or a masters in engineering with three years of work experience. Relocation to Idaho. 
 Length: One Year
 
-https://www.uidaho.edu/president/direct-reports/mcclure-center/istpf
+
+**Compensation:** 
+
+**Link:**  https://www.uidaho.edu/president/direct-reports/mcclure-center/istpf
+
 
 ## MOST Policy Fellows (Missouri)
 
-Eligibility requirements: Hold a Ph.D in a STEM or a Medical Field by September 2020, and be willing to relocate to the University of Missouri. 
-Length: One year, with encouragement to new for a additional year.
+**Length:** One Year, with a encouragement to renew for a additional year
 
-https://mostpolicyinitiative.org/fellows/
+**Entity: University of Missouri** 
+
+**Eligibility:** Hold a Ph.D in a STEM or a Medical Field by September 2020, and be willing to relocate to the University of Missouri.  
+
+**Compensation:** Up to $100,000. 
+
+**Link:** https://mostpolicyinitiative.org/fellows/
+
 
 ## Code for America
+https://www.codeforamerica.org
 
 Length:[Depends](https://www.codeforamerica.org/join-us). There is a Code for America team that one can join, but they also provide links to other civic technology jobs. They do have a[  fellowship](https://www.codeforamerica.org/programs/fellowship/meet-the-fellows) program in various cities, which change every year, with each fellowship lasting a single year. Additionally, most of the members of Code for America are volunteers.
 
@@ -99,7 +114,15 @@ A list of all the Code for America brigades can be found[  here](https://brigade
 
 ## Beta NYC
 
-Length: NA
+**Length:** NA
+
+**Entity:** NYC State Government
+
+**Eligibility:** NA
+
+**Compensation:** NA
+
+**Link: https://beta.nyc/**
 
 Beta NYC is a meetup group in the New York City focused on civic technology and open data within the city. They post meetups on the topic along with provide resources to the NYC government on various civic technology issues.
 
