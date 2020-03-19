@@ -21,9 +21,13 @@ You don't have to become a government employee forever to get involved in govern
 ## 18F
 
 **Length:** One to two years, with the option to extend up to four years.
+
 **Entity:**
+
 **Eligibility:** Be a U.S Citizenship with several years of experience. Application requires a government required resume.   
+
 **Compensation:** $90,000 to $130,000. Depends on federal pay structure. 
+
 **Link:** https://18f.gsa.gov/join/
 
 18F is an office contained within the General Services Administration whose main rule is to work with other government agencies to fix their various technical problems along with improving how the government uses technology to serve the public.
