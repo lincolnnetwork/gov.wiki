@@ -9,6 +9,7 @@ You don't have to become a government employee forever to get involved in govern
 ## CCST Science Fellows (California)
 
 Length: 10 Months
+
 Eligibility requirements: A Ph.D in a STEM field (majority of the time), along with the eligibility to work full-time for a employer in the United States.  Registered lobbyist can't apply. 
 
 https://ccst.us/ccst-science-fellows-program/
