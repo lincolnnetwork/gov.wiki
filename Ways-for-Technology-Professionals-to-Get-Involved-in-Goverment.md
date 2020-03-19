@@ -8,10 +8,15 @@ You don't have to become a government employee forever to get involved in govern
 
 ## AAAS Science & Technology Policy Fellowships
 
-Eligibility requirements: Relocation to D.C., a Ph.D in a STEM field, along with potentially a security clearance if a fellow of certain departments in D.C..  
-Length: 12 Months
+**Length:** 12 Months
 
-https://www.aaas.org/programs/science-technology-policy-fellowships
+**Entity:** American Association for the Advancement of Science
+
+**Eligibility:** Relocation to D.C., a Ph.D in a STEM field, along with potentially a security clearance if a fellow of certain departments in D.C..  
+
+**Compensation:** $80,000 - $105,000 
+
+**Link:** https://www.aaas.org/programs/science-technology-policy-fellowships
 
 ## 18F
 
@@ -145,13 +150,24 @@ Length: One Year
 
 
 ## Code for America
+
+**Length:** Depends. There is a Code for America team that one can join, but they also provide links to other civic technology jobs. They do have a[  fellowship](https://www.codeforamerica.org/programs/fellowship/meet-the-fellows) program in various cities, which change every year, with each fellowship lasting a single year. Additionally, most of the members of Code for America are volunteers.
+
+**Entity:** Code for America
+
+**Eligibility:** Be a US Citizen who has several years of work experience. 
+
+**Compensation:** A stipend of $35,000, along with additional pay from the partnering city. 
+
+**Link:** https://www.codeforamerica.org/programs/fellowship/meet-the-fellows
+
+
 https://www.codeforamerica.org
 
-Length:[Depends](https://www.codeforamerica.org/join-us). There is a Code for America team that one can join, but they also provide links to other civic technology jobs. They do have a[  fellowship](https://www.codeforamerica.org/programs/fellowship/meet-the-fellows) program in various cities, which change every year, with each fellowship lasting a single year. Additionally, most of the members of Code for America are volunteers.
 
 Code for America is a non-profit founded by Jennifer Pahlka after realizing that technologists needed to get involved on the city level as well. The volunteer organization consists of 85 chapters across the country who work with their local governments on various civic technology initiatives.
 
-A list of all the Code for America brigades can be found[  here](https://brigade.codeforamerica.org/).  
+A list of all the Code for America brigades can be found [here](https://brigade.codeforamerica.org/).  
 
 ## Beta NYC
 
