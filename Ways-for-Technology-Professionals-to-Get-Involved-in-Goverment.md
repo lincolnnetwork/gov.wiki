@@ -111,18 +111,6 @@ https://www.darpa.mil/work-with-us/recruitment-information
 
 https://www.darpa.mil/work-with-us/new-program-managers
 
-## Coding it Forward
-
-**Length:** 10 weeks.
-
-**Entity:** Federal agencies
-
-**Eligibility:** Software engineers, data scientists, product managers, and designers.
-
-**Compensation:** $4,000+ stipend, housing, and travel
-
-**Link:** https://www.codingitforward.com/fellowship
-
 # Local Government
 
 ## CCST Science Fellows (California)
