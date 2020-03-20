@@ -4,7 +4,7 @@ The state and federal government requires the work of technologists more now tha
 
 You don't have to become a government employee forever to get involved in government technology work. In practice, there are quite a few options available for technologists who want to get involved in the government. Below you can find a list of technology fellowships and initiatives from the city to federal level.
 
-Note: This list is oriented around non-student opportunities. There are various other programs available if you're a current or recent graduate. 
+Note: This list is oriented around opportunities for early and mid-career professionals. There are various other programs available if you're a current student or recent graduate. 
 
 # Federal Government
 
