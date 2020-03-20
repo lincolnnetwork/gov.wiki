@@ -10,7 +10,7 @@ You don't have to become a government employee forever to get involved in govern
 
 **Length:** 12 Months
 
-**Entity:** American Association for the Advancement of Science
+**Entity:** Congress, judiciary, and federal agencies
 
 **Eligibility:** Relocation to D.C., a Ph.D in a STEM field, along with potentially a security clearance if a fellow of certain departments in D.C..  
 
@@ -22,7 +22,7 @@ You don't have to become a government employee forever to get involved in govern
 
 **Length:** One to two years, with the option to extend up to four years.
 
-**Entity:**
+**Entity:** General Services Administration
 
 **Eligibility:** Be a U.S Citizenship with several years of experience. Application requires a government required resume.   
 
@@ -38,7 +38,7 @@ While 18F have offices in DC, New York, Chicago, and San Francisco, they are rem
 
 **Length:** Two years, can be renewed once for a total of four years
 
-**Entity:** General Services Administrations 
+**Entity:** US Digital Service
 
 **Eligibility:** Be an American citizen with several years of work experience. 
 
@@ -57,7 +57,7 @@ The US Digital Service requires those who work for them to relocate to Washingto
 
 **Length:** Twelve months
 
-**Entity:** Various federal government agencies. 
+**Entity:** Federal agencies. 
 
 **Eligibility:** Ability to work in a modern technical, design and product environment and the ability to work in the United States. 
 
@@ -73,7 +73,7 @@ The Presidential Innovation Fellows Program requires its fellows to be based in 
 
 **Length:** Twelve Months
 
-**Entity:** Legislative Branch of Congress (House and Senate)
+**Entity:** Congress
 
 **Eligibility:** Tech Congress a tech policy fellowship that partners technologists with members and committees in the house and senate to help them produce more informed tech policy. Fellows typically do work that a traditional staffer might do, except with a focus on technological issues like AI, data privacy, or cybersecurity.
 
@@ -85,7 +85,7 @@ The Presidential Innovation Fellows Program requires its fellows to be based in 
 ## ARPA-E Fellows
 **Length:** Two Years 
 
-**Entity:** ARPA-E
+**Entity:** Department of Energy
 
 **Eligibility:** A STEM Ph.D. along with US Citizenship and the willingness to relocate to the ARPA-E headquarters in D.C. 
 
