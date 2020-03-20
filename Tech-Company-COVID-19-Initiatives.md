@@ -2,7 +2,8 @@
 ## Social
 * FaceBook
 * Twitter
-
+* Discord
+    * [How to use Discord for your classroom](https://blog.discordapp.com/how-to-use-discord-for-your-classroom-8587bf78e6c4)
 
 ## Enterprise
 * Zoom
