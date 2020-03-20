@@ -2,7 +2,7 @@
 
 The state and federal government requires the work of technologists more now than ever. From improving data reporting at the[  US Census](https://www.census.gov/data.html) to rebuilding the[  Federal Election Commission's](https://www.fec.gov/) website to make the website easier to use for journalists to report on goverment spending, many technological updates have occurred in various government agencies.
 
-You don't have to become a government employee forever to get involved in government technology work. In practice, there are quite a few options available for technologists who want to get involved in the government. Below you can find a list of non-student technology fellowships and initiatives from the city to federal level.
+You don't have to become a government employee forever to get involved in government technology work. In practice, there are quite a few options available for technologists who want to get involved in the government. Below you can find a list of **non-student** technology fellowships and initiatives from the city to federal level.
 
 # Federal Government
 
