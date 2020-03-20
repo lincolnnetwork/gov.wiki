@@ -193,7 +193,7 @@ Office of Civic Innovation (San Francisco)
 
 Length: Depends. Companies can[  partner](https://www.innovation.sfgov.org/partners) with the Office of Civic Innovation for a negotiated amount of time, where employees can do volunteer work for the office, in exchange for a way for the company to engage with the government and organize various events via the Office of Civic Innovation.
 
-# Other Resources
+# Other Resources and Programs
 
 ## Public-Interest Technology Resources
 https://public-interest-tech.com/
@@ -203,3 +203,6 @@ https://www.hackpolicy.org/
 
 ## Aspen Tech Policy Hub
 https://www.aspentechpolicyhub.org/fellowship/
+
+## Coding it Forward
+https://www.codingitforward.com/fellowship
