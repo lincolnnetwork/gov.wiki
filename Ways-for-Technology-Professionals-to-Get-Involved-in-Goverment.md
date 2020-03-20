@@ -206,8 +206,7 @@ https://code.mil/
 ### Code.gov
 https://github.com/GSA/code-gov/blob/master/README.md
 
-### Public-Interest Technology Resources
-https://public-interest-tech.com/
+## Other Fellowships
 
 ### Policy Hackers Fellowship
 https://www.hackpolicy.org/
@@ -217,6 +216,11 @@ https://www.aspentechpolicyhub.org/fellowship/
 
 ### Coding it Forward
 https://www.codingitforward.com/fellowship
+
+## Misc
+
+### Public-Interest Technology Resources
+https://public-interest-tech.com/
 
 ### Defense Digital Service
 https://dds.mil/#join
