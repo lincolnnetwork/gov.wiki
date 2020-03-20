@@ -194,31 +194,32 @@ Office of Civic Innovation (San Francisco)
 Length: Depends. Companies can[  partner](https://www.innovation.sfgov.org/partners) with the Office of Civic Innovation for a negotiated amount of time, where employees can do volunteer work for the office, in exchange for a way for the company to engage with the government and organize various events via the Office of Civic Innovation.
 
 
-# Open Source
-
-## Code.mil
-https://code.mil/
-
-## Code.gov
-https://github.com/GSA/code-gov/blob/master/README.md
 
 
 # Other Resources and Programs
 
-## Public-Interest Technology Resources
+## Open Source
+
+### Code.mil
+https://code.mil/
+
+### Code.gov
+https://github.com/GSA/code-gov/blob/master/README.md
+
+### Public-Interest Technology Resources
 https://public-interest-tech.com/
 
-## Policy Hackers Fellowship
+### Policy Hackers Fellowship
 https://www.hackpolicy.org/
 
-## Aspen Tech Policy Hub
+### Aspen Tech Policy Hub
 https://www.aspentechpolicyhub.org/fellowship/
 
-## Coding it Forward
+### Coding it Forward
 https://www.codingitforward.com/fellowship
 
-## Defense Digital Service
+### Defense Digital Service
 https://dds.mil/#join
 
-## Hack the Pentagon
+### Hack the Pentagon
 https://www.hackerone.com/hack-the-pentagon
