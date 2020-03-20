@@ -205,7 +205,7 @@ Length: Depends. Companies can[  partner](https://www.innovation.sfgov.org/partn
 
 # Other Resources
 
-## Public Interest Tech
+## Public-Interest Technology Resources
 https://public-interest-tech.com/
 
 ## Policy Hackers Fellowship
