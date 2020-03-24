@@ -129,7 +129,7 @@ https://www.darpa.mil/work-with-us/new-program-managers
 
 ## Idaho Science & Technology Policy Fellowship
 
-**Length:** Up to $100,000
+**Length:** 12 months
 
 **Entity:** U of I, Boise State University and Idaho State University
 
@@ -137,7 +137,7 @@ https://www.darpa.mil/work-with-us/new-program-managers
 Length: One Year
 
 
-**Compensation:** 
+**Compensation:** Up to $100,000
 
 **Link:**  https://www.uidaho.edu/president/direct-reports/mcclure-center/istpf
 
