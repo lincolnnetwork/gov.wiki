@@ -189,7 +189,7 @@ A list of all the Code for America brigades can be found [here](https://brigade.
 
 Beta NYC is a meetup group in the New York City focused on civic technology and open data within the city. They post meetups on the topic along with provide resources to the NYC government on various civic technology issues.
 
-Office of Civic Innovation (San Francisco)
+## Office of Civic Innovation (San Francisco)
 
 Length: Depends. Companies can[  partner](https://www.innovation.sfgov.org/partners) with the Office of Civic Innovation for a negotiated amount of time, where employees can do volunteer work for the office, in exchange for a way for the company to engage with the government and organize various events via the Office of Civic Innovation.
 
