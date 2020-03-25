@@ -1,6 +1,8 @@
 # How the Tech Industry Has Mobilized to Respond to the Pandemic
 ## Social
 * FaceBook
+    * [$1M to Combat Coronavirus Health Misinformation](https://www.facebook.com/journalismproject/coronavirus-grants-fact-checking)
+    * [Workplace Platform for Governments and Emergency Health Organizations](https://www.facebook.com/workplace/blog/supporting-emergency-services-and-government-during-covid-19) 
 * Twitter
 * Discord
     * [How to use Discord for your classroom](https://blog.discordapp.com/how-to-use-discord-for-your-classroom-8587bf78e6c4)
@@ -34,6 +36,8 @@
     * Ensuring the Credibility of Health & Safety Information - News
 ‎    * Learn and Study From Home : App Store Story
     * Preparing your school's Apple devices for remote learning 
+    * [Apple News adds a special coverage section for tracking the coronavirus outbreak](https://techcrunch.com/2020/03/11/apple-news-adds-a-special-coverage-section-for-tracking-the-coronavirus-outbreak/)
+    *[All of Apple’s hourly workers will continue to receive pay in alignment with business as usual operations](https://www.apple.com/newsroom/2020/03/apples-covid-19-response/)
   	
 
 ## Social Distancing / Security
