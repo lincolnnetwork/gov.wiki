@@ -6,15 +6,32 @@
 Here at Lincoln, we believe technologists and innovators have an important role to play in addressing our nation’s most pressing problems. So we wanted to highlight tech companies that are supporting our nation and providing services to communities that are struggling. 
 
 ## Free Services
- * Airbnb
-    * [Free cancellations ](https://www.airbnb.com/help/article/2701/extenuating-circumstances-policy-and-the-coronavirus-covid19?_set_bev_on_new_domain=1585355176_MzVdDMsMGCStbXPn&locale=en) and full-refunds for reservations impacted by the coronavirus. Airbnb also curated a Resource Center with articles specifically related to Airbnb's actions and response to COVID-19.
 * Amazon
     * Amazon created a $5million relief fund for small businesses near Seattle's South Lake Union and Regrade neighborhoods. [Visit smallbusinessrelieffund.com](smallbusinessrelieffund.com) to apply for grant funding consideration. Amazon also contributed $1 million to a new Seattle Foundation fund to complement the work of public health officials and expand the local capacity to address the outbreak as efficiently as possible.
    * Amazon Music and Amazon Devices are working with [Musicians on Call](https://www.musiciansoncall.org/) to bring streaming music to hospital patients. While in-person visits are on hold due to the COVID-19 pandemic, patients are able to stream Amazon Music Unlimited for free, on donated Fire 7 tablets
+*Allo Communications
+    * Allo Communications is a fiber-optic internet provider servicing parts of Nebraska and Colorado. The company is offering [50 Mbps broadband service for free for 60 days ](https://journalstar.com/business/local/allo-offers-free-internet-other-alterations-for-customers/article_dab60bf9-bccc-51a3-af3a-9efdc67a776c.html)to households without Internet service, reducing fees for 60 days for existing and new broadband customers in need, and waiving service modification fees for businesses and residences.
+* Altice 
+    * Altice is [offering free internet service for 60 days ](https://www.alticeusa.com/news/articles/feature/corporate/altice-usa-brings-free-broadband-k-12-and-college-students-during-coronavirus-pandemic) to households with K-12 and college students. Those seeking access to internet can call: 
+ 866-200-9522 to enroll in Optimum region 
+ 888-633-0030 to enroll in Suddenlink region
 *AT&T
-    * [AT&T won’t terminate service and will waive late payment fees of any wireless, home phone or broadband residential or small business customer](https://www.att.com/help/covid-19/#FAQ3) for the next 60 days due to an inability to pay. It's waiving domestic wireless plan overage charges for data, voice, or text for residential and military families; delivering 60 days of free and unlimited use of Caribu, an app that enables families to connect through a video-call to read books, draw and learn together in real-time no matter where they are
+    * [AT&T won’t terminate service and will waive late payment fees of any wireless, home phone or broadband residential or small business customer](https://www.att.com/help/covid-19/#FAQ3) for the next 60 days due to an inability to pay. It's waiving domestic wireless plan overage charges for data, voice, or text for residential and military families; delivering 60 days of free and unlimited use of Caribu, an app that enables families to connect through a video-call to read books, draw and learn together in real-time no matter where they are. Customers that are financially struggling will not have their services disconnected. 
+* BEK Communication
+    * BEK will [provide its Lightband Internet service free for 4 months and immediately double customer internet speeds](https://www.bek.coop/uploads/bek-response-to-covid-19-3.17.2020.pdf) at no additional charge and help ensure connectivity by implementing a no late fee or disconnects policy due to economic hardships. Customers that are financially struggling will not have their services disconnected. 
 * Bluejeans
     * Bluejeans is offering [free access to our video conferencing service to first responders and NGOs](https://www.bluejeans.com/blog/bluejeans-statement-how-we-are-helping-customers-during-coronavirus-outbreak) helping communities manage outbreaks and protect citizens from further exposure.  First responders and NGOs may have organization-wide access to BlueJeans for an initial period of 90 days, and BlueJeans may extend that term as needed, [Please sign up here](https://www.bluejeans.com/first-responder-free-ninety-days). Additionally, Bluejeans is offering free resources for businesses navigating their new online workforce.
+* C Spire
+    * C Spire is a telecommunications company offering internet services specifically to households and hospitals in Mississippi, USA. The company is offering [free virtual screening through its telehealth app](https://www.cspire.com/cms/wireless/cspire-health/). With no insurance required, patients experiencing symptoms can schedule appointments and quickly connect face to face with a UMMC clinician over video chat. 
+    * The firm is repurposing its closed to [pilot complimentary WiFi for students in select parking areas](http://blog.cspire.com/corporate/c-spire-piloting-complimentary-wifi-for-students-in-select-parking-areas). At select C Spire retail locations, students and parents can pull into our parking lot, park their vehicle and log onto complimentary high-speed WiFi to help them work on school assignments.
+* CableONE/Sparklight
+    * [will be making unlimited data available on all internet services for the next 30 days and waiving late fees for its customers for the next 60 days.](https://www.sparklight.com/press/Pages/Sparklight-Makes-Unlimited-Data-Available-on-All-Internet-Plans-Waives-Late-Fees-During-Coronavirus-Crisis.aspx) Additionally, Sparklight is offering payment deferrals to customers who call to make arrangements.
+   * Charter Spectrum Mobile [opened their WiFi hotspots for public use (https://mobile.spectrum.com/support/article/360040980371/coronavirus-covid19-update) and expanding its [Spectrum Internet Assist](https://www.spectrum.com/browse/content/spectrum-internet-assist.html), to eligible low-income households and those impacted by COVID-19
+* Comcast
+   * Comcast is offering [free access to Xfinity WiFi hotspots in businesses and outdoor locations across the USA.](https://corporate.comcast.com/covid-19) This offer applies to non-Comcast customers as well. Please [click here](http://www.xfinity.com/wifi) for a map of Xfinity WiFi hotspots across the country. 
+    * Comcast is also offering 60 days of complimentary Internet Essentials service for all new customers and for existing Internet Essentials customers, they're increasing the speed of the program's internet service to 25 Mbps downstream and 3 Mbps upstream. For a current overview of everything Comcast is doing, [click here](https://www.xfinity.com/prepare).
+* Cox
+    * Cox is offering the first two months free of Connect2Compete internet service for those that qualify. Please [click here](https://www.cox.com/residential-shop/wlscontroller/connect2compete?campcode=tnt_c2c_home_page_modal_aps_20200319) to apply for the service. For those that don't qualify, Cox is offering [discounted internet rates](https://www.cox.com/residential/internet.html?campcode=tnt_c2c_home_page_modal_sip_20200319) and free online education tools for K-12 students. 
 * Discord
     * [Discord is offering dedicated, free to use, ](https://blog.discordapp.com/how-to-use-discord-for-your-classroom-8587bf78e6c4) invite-only class space where educators can organize real-time teaching environments with up to 50 people at a time
 * DownDog Yoga
@@ -23,10 +40,16 @@ Here at Lincoln, we believe technologists and innovators have an important role 
     * Dropbox is working with the U.S. Chamber of Commerce Foundation to offer free Dropbox Business subscriptions for a three-month period to nonprofits and NGOs that are focused on fighting COVID-19. Dropbox encourages organizations working to stop the virus or providing relief to those impacted are to apply [here](https://www.uschamberfoundation.org/aid-event/coronavirus-covid-19/dropbox-coronavirus-covid-19-response)
 * Google
     * Google announced it would be rolling out [free access to advanced features ](https://www.uschamberfoundation.org/aid-event/coronavirus-covid-19/google-coronavirus-covid-19-response) for Hangouts Meet to all G Suite and G Suite for Education customers globally through July 1st. That means that organizations can host meetings with up to 250 participants, live stream to up to 100,000 viewers within a single domain, and record and save meetings to Google Drive. Normally, Google charges $13 extra per user per month for these features in addition to G Suite access under its “enterprise” tier, which adds up to a total of $25 per user per month.
+* Hotwire Communications
+    * [Offering free 100 Mbps broadband for two months](https://gethotwired.com/) to new
+customers that are students and in low-income households.
 * Microsoft
     * Microsoft is offering a [free six-month trial globally for a premium tier of Microsoft Teams](https://www.uschamberfoundation.org/aid-event/coronavirus-covid-19/microsoft-coronavirus-covid-19-response). Originally designed to ramp up communications between hospitals, schools, and businesses, this feature is now available globally and all restrictions on user numbers have been lifted. Microsoft is also donating $1 million to a fund for Seattle-area rapid response to the coronavirus outbreak.
 * Rackspace
     * Rackspace is a cloud computing company offering [free 6-month program to anyone participating in relief efforts](https://www.rackspace.com/lp/special-offer-openstack-compute-resources) (including pharmaceutical and scientific research, healthcare, educational, and non-profit organizations) needing massive amounts of computing services to fight the spread and reduce the impact of COVID-19. Current Rackspace customers can now add Microsoft Teams to their [Office 365 account for free for 6 months](https://www.rackspace.com/lp/free-trial-microsoft-teams)
+*Spectrum Mobile
+ 
+
 * Zoom
     * Zoom has stepped up and become the new favorite for seamless Face-to-Face communication between patients & providers, friends & families. students & educators. Please [click here](https://zoom.us/docs/en-us/covid19.html) to see the long list of free applications and tutorials to move your communications through Zoom
 
