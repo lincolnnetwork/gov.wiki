@@ -1,13 +1,13 @@
 > # How the Tech Industry Has Mobilized to Respond to the Pandemic
 
 ***
-[In a recent interview, ](https://www.cnbc.com/2020/03/25/coronavirus-mark-cuban-warns-against-rushing-employees-back-to-work.html), business mogul Mark Cuban said, **"How companies treat workers during a pandemic could define the brand for decades"**
+[In a recent interview, ](https://www.cnbc.com/2020/03/25/coronavirus-mark-cuban-warns-against-rushing-employees-back-to-work.html) business mogul Mark Cuban said, **"How companies treat workers during a pandemic could define the brand for decades"**
 
 Here at Lincoln, we believe technologists and innovators have an important role to play in addressing our nation’s most pressing problems. So we wanted to highlight tech companies that are supporting our nation and providing services to communities that are struggling. 
 
 ## Free Services
 * Amazon
-    * Amazon created a $5million relief fund for small businesses near Seattle's South Lake Union and Regrade neighborhoods. [Visit smallbusinessrelieffund.com](smallbusinessrelieffund.com) to apply for grant funding consideration. Amazon also contributed $1 million to a new Seattle Foundation fund to complement the work of public health officials and expand the local capacity to address the outbreak as efficiently as possible.
+    * Amazon created a $5million relief fund for small businesses near Seattle's South Lake Union and Regrade neighborhoods. [Click here](https://amazonsmallbusinessrelief.force.com/SelfRegisterPage) to apply for grant funding consideration. Amazon also contributed $1 million to a new Seattle Foundation fund to complement the work of public health officials and expand the local capacity to address the outbreak as efficiently as possible.
    * Amazon Music and Amazon Devices are working with [Musicians on Call](https://www.musiciansoncall.org/) to bring streaming music to hospital patients. While in-person visits are on hold due to the COVID-19 pandemic, patients are able to stream Amazon Music Unlimited for free, on donated Fire 7 tablets
 *Allo Communications
     * Allo Communications is a fiber-optic internet provider servicing parts of Nebraska and Colorado. The company is offering [50 Mbps broadband service for free for 60 days ](https://journalstar.com/business/local/allo-offers-free-internet-other-alterations-for-customers/article_dab60bf9-bccc-51a3-af3a-9efdc67a776c.html)to households without Internet service, reducing fees for 60 days for existing and new broadband customers in need, and waiving service modification fees for businesses and residences.
@@ -23,10 +23,10 @@ Here at Lincoln, we believe technologists and innovators have an important role 
     * Bluejeans is offering [free access to our video conferencing service to first responders and NGOs](https://www.bluejeans.com/blog/bluejeans-statement-how-we-are-helping-customers-during-coronavirus-outbreak) helping communities manage outbreaks and protect citizens from further exposure.  First responders and NGOs may have organization-wide access to BlueJeans for an initial period of 90 days, and BlueJeans may extend that term as needed, [Please sign up here](https://www.bluejeans.com/first-responder-free-ninety-days). Additionally, Bluejeans is offering free resources for businesses navigating their new online workforce.
 * C Spire
     * C Spire is a telecommunications company offering internet services specifically to households and hospitals in Mississippi, USA. The company is offering [free virtual screening through its telehealth app](https://www.cspire.com/cms/wireless/cspire-health/). With no insurance required, patients experiencing symptoms can schedule appointments and quickly connect face to face with a UMMC clinician over video chat. 
-    * The firm is repurposing its closed to [pilot complimentary WiFi for students in select parking areas](http://blog.cspire.com/corporate/c-spire-piloting-complimentary-wifi-for-students-in-select-parking-areas). At select C Spire retail locations, students and parents can pull into our parking lot, park their vehicle and log onto complimentary high-speed WiFi to help them work on school assignments.
+    * The firm is repurposing its closed stores to [pilot complimentary WiFi for students in select parking areas](http://blog.cspire.com/corporate/c-spire-piloting-complimentary-wifi-for-students-in-select-parking-areas). At select C Spire retail locations, students and parents can pull into our parking lot, park their vehicle and log onto complimentary high-speed WiFi to help them work on school assignments.
 * CableONE/Sparklight
-    * [will be making unlimited data available on all internet services for the next 30 days and waiving late fees for its customers for the next 60 days.](https://www.sparklight.com/press/Pages/Sparklight-Makes-Unlimited-Data-Available-on-All-Internet-Plans-Waives-Late-Fees-During-Coronavirus-Crisis.aspx) Additionally, Sparklight is offering payment deferrals to customers who call to make arrangements.
-   * Charter Spectrum Mobile [opened their WiFi hotspots for public use (https://mobile.spectrum.com/support/article/360040980371/coronavirus-covid19-update) and expanding its [Spectrum Internet Assist](https://www.spectrum.com/browse/content/spectrum-internet-assist.html), to eligible low-income households and those impacted by COVID-19
+    * [Will be making unlimited data available on all internet services for the next 30 days and waiving late fees for its customers for the next 60 days.](https://www.sparklight.com/press/Pages/Sparklight-Makes-Unlimited-Data-Available-on-All-Internet-Plans-Waives-Late-Fees-During-Coronavirus-Crisis.aspx) Additionally, Sparklight is offering payment deferrals to customers who call to make arrangements.
+* Charter Spectrum Mobile [opened their WiFi hotspots for public use](https://mobile.spectrum.com/support/article/360040980371/coronavirus-covid19-update) and expanding its [Spectrum Internet Assist program](https://www.spectrum.com/browse/content/spectrum-internet-assist.html), to eligible low-income households and those impacted by COVID-19
 * Comcast
    * Comcast is offering [free access to Xfinity WiFi hotspots in businesses and outdoor locations across the USA.](https://corporate.comcast.com/covid-19) This offer applies to non-Comcast customers as well. Please [click here](http://www.xfinity.com/wifi) for a map of Xfinity WiFi hotspots across the country. 
     * Comcast is also offering 60 days of complimentary Internet Essentials service for all new customers and for existing Internet Essentials customers, they're increasing the speed of the program's internet service to 25 Mbps downstream and 3 Mbps upstream. For a current overview of everything Comcast is doing, [click here](https://www.xfinity.com/prepare).
@@ -110,12 +110,7 @@ This is, of course, in addition to their increased work delivering groceries to 
 * Twitter
     * [Twitter, Facebook, And Instagram Are Tackling The Coronavirus fake news Problem](https://www.forbes.com/sites/bernardmarr/2020/03/27/finding-the-truth-about-covid-19-how-facebook-twitter-and-instagram-are-tackling-fake-news/#69399ae61977) As the crisis developed, Twitter stepped up its use of machine learning algorithms to detect the spread of false information and ensure users searching for information on the virus are shown reliable and authoritative sources such as the World Health Organization or national health agencies. In-house, the company will help all employees cover expenses for setting up home offices. Contractors, vendors and hourly workers who cannot work from home will continue to be paid for their standard working hours while the work-from-home policy is in effect. Twitter also said it will cover additional daycare expenses parents may have if their usual daycares close due to COVID-19.
 
+# In Conclusion
+This pandemic has shown us that public-private cooperation **can ** overcome regulatory and bureaucratic lag while still spurring enterprise and entrepreneurship. Unique combinations of tech firms, universities, laboratories, governments, and countries have partnered up to solve our most pressing problems. Let's keep this same energy post-pandemic. 
 
 
-# Useful Governments
-* Singapore
-    * COVID-19 Singapore Dashboard | UCA
-* Taiwan
-* Hong Kong
-* Japan
-* South Korea
