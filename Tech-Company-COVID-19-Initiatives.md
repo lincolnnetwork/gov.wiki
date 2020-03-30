@@ -1,7 +1,6 @@
-    > # How the Tech Industry Has Mobilized to Respond to the Pandemic
+# How the Tech Industry Has Mobilized to Respond to the Pandemic
 
-#########
-[In a recent interview, ](https://www.cnbc.com/2020/03/25/coronavirus-mark-cuban-warns-against-rushing-employees-back-to-work.html) business mogul Mark Cuban said, ######"How companies treat workers during a pandemic could define the brand for decades"######
+[In a recent interview, ](https://www.cnbc.com/2020/03/25/coronavirus-mark-cuban-warns-against-rushing-employees-back-to-work.html) business mogul Mark Cuban said, "How companies treat workers during a pandemic could define the brand for decades"
 
 Here at Lincoln, we believe technologists and innovators have an important role to play in addressing our nation’s most pressing problems. So we wanted to highlight tech companies that are supporting our nation and providing services to communities that are struggling. 
 
