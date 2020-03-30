@@ -14,7 +14,7 @@ Here at Lincoln, we believe technologists and innovators have an important role 
 * Altice is [offering free internet service for 60 days ](https://www.alticeusa.com/news/articles/feature/corporate/altice-usa-brings-free-broadband-k-12-and-college-students-during-coronavirus-pandemic) to households with K-12 and college students. Those seeking access to internet can call: 
  866-200-9522 to enroll in Optimum region 
  888-633-0030 to enroll in Suddenlink region
-###AT&T
+### AT&T
 * [AT&T won’t terminate service and will waive late payment fees of any wireless, home phone or broadband residential or small business customer](https://www.att.com/help/covid-19/#FAQ3) for the next 60 days due to an inability to pay. It's waiving domestic wireless plan overage charges for data, voice, or text for residential and military families; delivering 60 days of free and unlimited use of Caribu, an app that enables families to connect through a video-call to read books, draw and learn together in real-time no matter where they are. Customers that are financially struggling will not have their services disconnected. 
 ### BEK Communication
 * BEK will [provide its Lightband Internet service free for 4 months and immediately double customer internet speeds](https://www.bek.coop/uploads/bek-response-to-covid-19-3.17.2020.pdf) at no additional charge and help ensure connectivity by implementing a no late fee or disconnects policy due to economic hardships. Customers that are financially struggling will not have their services disconnected. 
@@ -27,14 +27,12 @@ Here at Lincoln, we believe technologists and innovators have an important role 
 * [Will be making unlimited data available on all internet services for the next 30 days and waiving late fees for its customers for the next 60 days.](https://www.sparklight.com/press/Pages/Sparklight-Makes-Unlimited-Data-Available-on-All-Internet-Plans-Waives-Late-Fees-During-Coronavirus-Crisis.aspx) Additionally, Sparklight is offering payment deferrals to customers who call to make arrangements.
 ### Charter Spectrum Mobile [opened their WiFi hotspots for public use](https://mobile.spectrum.com/support/article/360040980371/coronavirus-covid19-update) and expanding its [Spectrum Internet Assist program](https://www.spectrum.com/browse/content/spectrum-internet-assist.html), to eligible low-income households and those impacted by COVID-19
 ### Comcast
-%  Comcast is offering [free access to Xfinity WiFi hotspots in businesses and outdoor locations across the USA.](https://corporate.comcast.com/covid-19) This offer applies to non-Comcast customers as well. Please [click here](http://www.xfinity.com/wifi) for a map of Xfinity WiFi hotspots across the country. 
+* Comcast is offering [free access to Xfinity WiFi hotspots in businesses and outdoor locations across the USA.](https://corporate.comcast.com/covid-19) This offer applies to non-Comcast customers as well. Please [click here](http://www.xfinity.com/wifi) for a map of Xfinity WiFi hotspots across the country. 
 * Comcast is also offering 60 days of complimentary Internet Essentials service for all new customers and for existing Internet Essentials customers, they're increasing the speed of the program's internet service to 25 Mbps downstream and 3 Mbps upstream. For a current overview of everything Comcast is doing, [click here](https://www.xfinity.com/prepare).
 ### Cox
 * Cox is offering the first two months free of Connect2Compete internet service for those that qualify. Please [click here](https://www.cox.com/residential-shop/wlscontroller/connect2compete?campcode=tnt_c2c_home_page_modal_aps_20200319) to apply for the service. For those that don't qualify, Cox is offering [discounted internet rates](https://www.cox.com/residential/internet.html?campcode=tnt_c2c_home_page_modal_sip_20200319) and free online education tools for K-12 students. 
 ### Discord
 * [Discord is offering dedicated, free to use, ](https://blog.discordapp.com/how-to-use-discord-for-your-classroom-8587bf78e6c4) invite-only class space where educators can organize real-time teaching environments with up to 50 people at a time
-### DownDog Yoga
-* To reinforce social distancing and support health at home, Down Dog made all apps - Down Dog, Yoga for Beginners, HIIT, Barre, and 7 Minute Workout - completely free until May 1st. Down Dog is also offering free access until July 1st for all students and teachers (K-12 and college) and all healthcare professionals. To access the free school membership, please register your school's domain [here](downdogapp.com/schools). For healthcare professionals, Please [click here](downdogapp.com/healthcare )
 ### Dropbox
 * Dropbox is working with the U.S. Chamber of Commerce Foundation to offer free Dropbox Business subscriptions for a three-month period to nonprofits and NGOs that are focused on fighting COVID-19. Dropbox encourages organizations working to stop the virus or providing relief to those impacted are to apply [here](https://www.uschamberfoundation.org/aid-event/coronavirus-covid-19/dropbox-coronavirus-covid-19-response)
 ### Google
@@ -51,8 +49,6 @@ customers that are students and in low-income households.
 
 ### Zoom
 * Zoom has stepped up and become the new favorite for seamless Face-to-Face communication between patients & providers, friends & families. students & educators. Please [click here](https://zoom.us/docs/en-us/covid19.html) to see the long list of free applications and tutorials to move your communications through Zoom
-
-
 
 ## Donations
 ### Amazon
@@ -76,7 +72,7 @@ customers that are students and in low-income households.
 * Postmates created the [Fleet Relief Fund](https://support.postmates.com/fleet/articles/360040757531-article-Postmates-Fleet-Relief-Fund--Coronavirus) to provide members of our Fleet with a relief credit to be used for health expenses such as co-pays or wellness products. Additionally, to support small businesses, Postmates will temporarily waive commission fees for businesses in the SF Bay Area. Any interested SF-Bay Area merchant can create an account and start delivering without additional cost during the pilot. Postmates is also working with restaurant associations and city governments to better support local restaurants.
 ### Quicken Loans
 * The Quicken Loans Community Fund and Gilbert Family Foundation [announced a combined $1.2 million donation to address the ongoing impact of coronavirus](https://www.quickenloans.com/press-room/2020/03/16/quicken-loans-community-fund-and-gilbert-family-foundation-announce-1-2-million-donation-to-address-detroit-coronavirus-impact/) in the corporations home cities of Detroit, Cleveland, Phoenix, and Charlotte.
-###Verizon
+### Verizon
 * [Customers get access to SHOWTIME, Epix, Quizlet, Chegg, Bookful and more for free](https://www.verizon.com/about/news/verizon-customers-learning-tools-premium-tv) with their new initative, _More at Home...on Us_. Please check out the link to see the full list of free benefits!
 * Verizon has also launched weekly streaming music and entertainment series to support small businesses, waived late fees and overage charges for residential and small business customers impacted by COVID-19. They're offering free international calling for consumer wireless and home voice customers to CDC select countries, unlimited domestic calling for wireless consumers on limited-minute plans, waived activation fees on new wireless lines of service and upgrades, additional 15GB of high-speed data automatically added for wireless consumer and small business customers, and a new affordable Fios Home Internet option for low-income households. [Click here to apply for benefits](https://www.verizon.com/about/news/our-response-coronavirus)
 
@@ -86,7 +82,7 @@ customers that are students and in low-income households.
 * [Amazon Lex](https://aws.amazon.com/pt/lex/ ) is powering smart hub technology for [Electronic Caregiver, ](https://electroniccaregiver.com/ecgcovid/) a health and safety monitoring device provider, to aid in the detection and treatment of COVID-19. The technology allows healthcare professionals to monitor vitals remotely through wearable devices. If an elevated-temperature reading occurs, the technology triggers a voice interaction between the healthcare provider with the wearable and the patient to check symptoms and assess a COVID-19 risk score. The solution can also connect to a physician-on-demand telehealth service to provide additional diagnosis and order prescriptions remotely.
 To support the UK government, Amazon is joining a coalition of companies, universities, and research institutions alongside the [National Health Service (NHS) ](https://blog.aboutamazon.co.uk/company-news/How-Amazon-is-using-its-logistics-network-to-support-the-UK-Government) to deliver test kits to critical workers. 
 This is, of course, in addition to their increased work delivering groceries to encourage social distancing.
-###Apple
+### Apple
 * [Apple releases new COVID-19 app and website](https://www.apple.com/newsroom/2020/03/apple-releases-new-covid-19-app-and-website-based-on-CDC-guidance/) available on the App Store. It was created in partnership with the CDC,1 the White House Coronavirus Task Force and FEMA to make it easy for people across the country to get trusted information and guidance. 
 ### eBay
 * eBay has committed to [shutting down all postings that exhibit unfair pricing ](https://community.ebay.com/t5/Announcements/UPDATE-Important-information-about-listings-associated-with/ba-p/30734312) for buyers. Effective immediately, eBay will block new listings and start to remove listings that sell: Health care masks including N95/N100 and surgical masks, Hand Sanitizer/Gel, Disinfecting Wipes   
@@ -103,7 +99,7 @@ This is, of course, in addition to their increased work delivering groceries to 
 ### Intuit
 * Intuit-owned QuickBooks seeded $1 million to create its [Small Business Relief Initiative](https://quickbooks.intuit.com/smallbusinesshelp/) where they share expert tips for businesses on how to keep employees and customers safe and informed. In-house, Intuit has extended sick leave for employees and have continued to pay their hourly service workers. 
 ### Microsoft
-%  In healthcare, Microsoft has partnered with the [Allen Institute for AI ](https://allenai.org/), Chan Zuckerberg Initiative, [ Georgetown University’s Center for Security and Emerging Technology](https://cset.georgetown.edu/), and the [ National Library of Medicine of the National Institutes of Health ](https://www.nlm.nih.gov/) to release [the COVID-19 Open Research Dataset of scholarly literature about COVID-19](the COVID-19 Open Research Dataset of scholarly literature about COVID-19), SARS-CoV-2, and the coronavirus group. Microsoft's web-scale literature curation tools were used to identify and bring together worldwide scientific efforts and results. 
+* In healthcare, Microsoft has partnered with the [Allen Institute for AI ](https://allenai.org/), Chan Zuckerberg Initiative, [ Georgetown University’s Center for Security and Emerging Technology](https://cset.georgetown.edu/), and the [ National Library of Medicine of the National Institutes of Health ](https://www.nlm.nih.gov/) to release [the COVID-19 Open Research Dataset of scholarly literature about COVID-19](the COVID-19 Open Research Dataset of scholarly literature about COVID-19), SARS-CoV-2, and the coronavirus group. Microsoft's web-scale literature curation tools were used to identify and bring together worldwide scientific efforts and results. 
 ### Palantir
 * To Track Virus and support global healthcare systems, Palantir is offering its services to hospitals to [support real-time reporting of critical data](https://medium.com/palantir/automating-the-covid-persons-under-investigation-form-883fba2740c8?source=friends_link&sk=6555f0e375481bc04d764a4a9ddda561).
 ### Twitter
