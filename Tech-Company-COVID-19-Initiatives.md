@@ -6,7 +6,7 @@
 Here at Lincoln, we believe technologists and innovators have an important role to play in addressing our nation’s most pressing problems. So we wanted to highlight tech companies that are supporting our nation and providing services to communities that are struggling. 
 
 ## Free Services
-* Amazon
+### Amazon
     * Amazon created a $5million relief fund for small businesses near Seattle's South Lake Union and Regrade neighborhoods. [Click here](https://amazonsmallbusinessrelief.force.com/SelfRegisterPage) to apply for grant funding consideration. Amazon also contributed $1 million to a new Seattle Foundation fund to complement the work of public health officials and expand the local capacity to address the outbreak as efficiently as possible.
    * Amazon Music and Amazon Devices are working with [Musicians on Call](https://www.musiciansoncall.org/) to bring streaming music to hospital patients. While in-person visits are on hold due to the COVID-19 pandemic, patients are able to stream Amazon Music Unlimited for free, on donated Fire 7 tablets
 *Allo Communications
