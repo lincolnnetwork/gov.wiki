@@ -4,6 +4,8 @@
 
 Here at Lincoln, we believe technologists and innovators have an important role to play in addressing our nation’s most pressing problems. So we wanted to highlight tech companies that are supporting our nation and providing services to communities that are struggling. 
 
+***
+
 ## Free Services
 ### Amazon
 * Amazon created a $5million relief fund for small businesses near Seattle's South Lake Union and Regrade neighborhoods. [Click here](https://amazonsmallbusinessrelief.force.com/SelfRegisterPage) to apply for grant funding consideration. Amazon also contributed $1 million to a new Seattle Foundation fund to complement the work of public health officials and expand the local capacity to address the outbreak as efficiently as possible Amazon Music and Amazon Devices are working with [Musicians on Call](https://www.musiciansoncall.org/) to bring streaming music to hospital patients. While in-person visits are on hold due to the COVID-19 pandemic, patients are able to stream Amazon Music Unlimited for free, on donated Fire 7 tablets
@@ -50,6 +52,8 @@ customers that are students and in low-income households.
 ### Zoom
 * Zoom has stepped up and become the new favorite for seamless Face-to-Face communication between patients & providers, friends & families. students & educators. Please [click here](https://zoom.us/docs/en-us/covid19.html) to see the long list of free applications and tutorials to move your communications through Zoom
 
+***
+
 ## Donations
 ### Amazon
 * Amazon is donating more than 250,000 critical items to patients in quarantine or recovering from COVID-19 across the Seattle area. Items include linens, towels, shelf-stable food, Amazon Devices, entertainment items, and other supplies.
@@ -76,6 +80,8 @@ customers that are students and in low-income households.
 * [Customers get access to SHOWTIME, Epix, Quizlet, Chegg, Bookful and more for free](https://www.verizon.com/about/news/verizon-customers-learning-tools-premium-tv) with their new initative, _More at Home...on Us_. Please check out the link to see the full list of free benefits!
 * Verizon has also launched weekly streaming music and entertainment series to support small businesses, waived late fees and overage charges for residential and small business customers impacted by COVID-19. They're offering free international calling for consumer wireless and home voice customers to CDC select countries, unlimited domestic calling for wireless consumers on limited-minute plans, waived activation fees on new wireless lines of service and upgrades, additional 15GB of high-speed data automatically added for wireless consumer and small business customers, and a new affordable Fios Home Internet option for low-income households. [Click here to apply for benefits](https://www.verizon.com/about/news/our-response-coronavirus)
 
+
+***
 
 ## Enterprise
 ### Amazon
@@ -104,6 +110,8 @@ This is, of course, in addition to their increased work delivering groceries to 
 * To Track Virus and support global healthcare systems, Palantir is offering its services to hospitals to [support real-time reporting of critical data](https://medium.com/palantir/automating-the-covid-persons-under-investigation-form-883fba2740c8?source=friends_link&sk=6555f0e375481bc04d764a4a9ddda561).
 ### Twitter
 * [Twitter, Facebook, And Instagram Are Tackling The Coronavirus fake news Problem](https://www.forbes.com/sites/bernardmarr/2020/03/27/finding-the-truth-about-covid-19-how-facebook-twitter-and-instagram-are-tackling-fake-news/#69399ae61977) As the crisis developed, Twitter stepped up its use of machine learning algorithms to detect the spread of false information and ensure users searching for information on the virus are shown reliable and authoritative sources such as the World Health Organization or national health agencies. In-house, the company will help all employees cover expenses for setting up home offices. Contractors, vendors and hourly workers who cannot work from home will continue to be paid for their standard working hours while the work-from-home policy is in effect. Twitter also said it will cover additional daycare expenses parents may have if their usual daycares close due to COVID-19.
+
+***
 
 # Conclusion
 This pandemic has shown us that public-private cooperation can overcome regulatory and bureaucratic lag while still spurring enterprise and entrepreneurship. Unique combinations of tech firms, universities, laboratories, governments, and countries have partnered up to solve our most pressing problems. Let's keep this same energy post-pandemic. 
