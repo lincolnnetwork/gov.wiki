@@ -105,7 +105,7 @@ This is, of course, in addition to their increased work delivering groceries to 
 ### Twitter
 * [Twitter, Facebook, And Instagram Are Tackling The Coronavirus fake news Problem](https://www.forbes.com/sites/bernardmarr/2020/03/27/finding-the-truth-about-covid-19-how-facebook-twitter-and-instagram-are-tackling-fake-news/#69399ae61977) As the crisis developed, Twitter stepped up its use of machine learning algorithms to detect the spread of false information and ensure users searching for information on the virus are shown reliable and authoritative sources such as the World Health Organization or national health agencies. In-house, the company will help all employees cover expenses for setting up home offices. Contractors, vendors and hourly workers who cannot work from home will continue to be paid for their standard working hours while the work-from-home policy is in effect. Twitter also said it will cover additional daycare expenses parents may have if their usual daycares close due to COVID-19.
 
-# In Conclusion
-This pandemic has shown us that public-private cooperation ######can ###### overcome regulatory and bureaucratic lag while still spurring enterprise and entrepreneurship. Unique combinations of tech firms, universities, laboratories, governments, and countries have partnered up to solve our most pressing problems. Let's keep this same energy post-pandemic. 
+# Conclusion
+This pandemic has shown us that public-private cooperation can overcome regulatory and bureaucratic lag while still spurring enterprise and entrepreneurship. Unique combinations of tech firms, universities, laboratories, governments, and countries have partnered up to solve our most pressing problems. Let's keep this same energy post-pandemic. 
 
 
