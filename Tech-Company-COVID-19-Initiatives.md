@@ -5,7 +5,7 @@
 Here at Lincoln, we believe technologists and innovators have an important role to play in addressing our nation’s most pressing problems. So we wanted to highlight tech companies that are supporting our nation and providing services to communities that are struggling. 
 
 ***
-## Special Project
+## Special Projects
 * [The U.S. Digital Response](https://www.usdigitalresponse.org/) team has quickly created a group of more than 2,500 qualified former U.S. Deputy CTOs, operational specialists, and public interest technology volunteers to help government at all levels with rapid response to COVID-19. Please [use this form to request a volunteer or a volunteer team](https://docs.google.com/forms/d/e/1FAIpQLSfdwDvDnFd2dOyuMKuhjn0uUy5uw4Vf5lnVZQDH0obslTCrOg/viewform). This organization is a marvelous example of public servants rapidly using technology to solve national issues.
 
 
