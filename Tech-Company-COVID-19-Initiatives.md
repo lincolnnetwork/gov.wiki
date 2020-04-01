@@ -6,9 +6,10 @@ Here at Lincoln, we believe technologists and innovators have an important role 
 
 ***
 ## Special Projects
+### U.S. Digital Response
 * [The U.S. Digital Response](https://www.usdigitalresponse.org/) team has quickly created a group of more than 2,500 qualified former U.S. Deputy CTOs, operational specialists, and public interest technology volunteers to help government at all levels with rapid response to COVID-19. Please [use this form to request a volunteer or a volunteer team](https://docs.google.com/forms/d/e/1FAIpQLSfdwDvDnFd2dOyuMKuhjn0uUy5uw4Vf5lnVZQDH0obslTCrOg/viewform). This organization is a marvelous example of public servants rapidly using technology to solve national issues.
 
-
+***
 ## Free Services
 ### Amazon
 * Amazon created a $5million relief fund for small businesses near Seattle's South Lake Union and Regrade neighborhoods. [Click here](https://amazonsmallbusinessrelief.force.com/SelfRegisterPage) to apply for grant funding consideration. Amazon also contributed $1 million to a new Seattle Foundation fund to complement the work of public health officials and expand the local capacity to address the outbreak as efficiently as possible Amazon Music and Amazon Devices are working with [Musicians on Call](https://www.musiciansoncall.org/) to bring streaming music to hospital patients. While in-person visits are on hold due to the COVID-19 pandemic, patients are able to stream Amazon Music Unlimited for free, on donated Fire 7 tablets
