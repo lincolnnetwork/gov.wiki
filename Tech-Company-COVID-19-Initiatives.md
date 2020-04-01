@@ -8,7 +8,14 @@ Here at Lincoln, we believe technologists and innovators have an important role 
 ## Special Projects
 ### U.S. Digital Response
 * [The U.S. Digital Response](https://www.usdigitalresponse.org/) team has quickly created a group of more than 2,500 qualified former U.S. Deputy CTOs, operational specialists, and public interest technology volunteers to help government at all levels with rapid response to COVID-19. Please [use this form to request a volunteer or a volunteer team](https://docs.google.com/forms/d/e/1FAIpQLSfdwDvDnFd2dOyuMKuhjn0uUy5uw4Vf5lnVZQDH0obslTCrOg/viewform). This organization is a marvelous example of public servants rapidly using technology to solve national issues.
-
+### Harvard Belfer Center
+* [Belfer Center COVID-19 Digital Resources](hhttps://www.belfercenter.org/publication/covid-19-digital-resources)
+### Open PPE Project
+* [Open PPE](https://t.co/9EKtuzQkLF?amp=1). Design & manufacture Personal Protective Equipment.
+### National PPE Coalition
+* [National PPE Coalition](https://www.ppecoalition.com/)
+## Emergent Ventures
+* [Emergent Ventures COVID-19 Prize Fund](https://www.mercatus.org/features/mercatus-launches-prize-fund-combat-covid-19)
 ***
 ## Free Services
 ### Amazon
