@@ -6,6 +6,10 @@ You don't have to become a government employee forever to get involved in govern
 
 Note: This list is oriented around opportunities for early and mid-career technology professionals. There are various other programs available if you're a current student or recent graduate. 
 
+# Special Projects
+## U.S. Digital Response
+[The U.S. Digital Response](https://www.usdigitalresponse.org/) team has quickly created a group of more than 2,500 qualified former U.S. Deputy CTOs, operational specialists, and public interest technology volunteers to help government at all levels with rapid response to COVID-19. Please [use this form to request a volunteer or a volunteer team](https://docs.google.com/forms/d/e/1FAIpQLSfdwDvDnFd2dOyuMKuhjn0uUy5uw4Vf5lnVZQDH0obslTCrOg/viewform). 
+
 # Federal Government
 
 ## AAAS Science & Technology Policy Fellowships
