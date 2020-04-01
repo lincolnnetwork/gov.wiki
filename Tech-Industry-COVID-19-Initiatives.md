@@ -8,12 +8,6 @@ Here at Lincoln, we believe technologists and innovators have an important role 
 ## Special Projects
 ### U.S. Digital Response
 * [The U.S. Digital Response](https://www.usdigitalresponse.org/) team has quickly created a group of more than 2,500 qualified former U.S. Deputy CTOs, operational specialists, and public interest technology volunteers to help government at all levels with rapid response to COVID-19. Please [use this form to request a volunteer or a volunteer team](https://docs.google.com/forms/d/e/1FAIpQLSfdwDvDnFd2dOyuMKuhjn0uUy5uw4Vf5lnVZQDH0obslTCrOg/viewform). This organization is a marvelous example of public servants rapidly using technology to solve national issues.
-### Harvard Belfer Center
-* [Belfer Center COVID-19 Digital Resources](https://www.belfercenter.org/publication/covid-19-digital-resources)
-### Open PPE Project
-* [Open PPE](https://t.co/9EKtuzQkLF?amp=1). Design & manufacture Personal Protective Equipment.
-### National PPE Coalition
-* [National PPE Coalition](https://www.ppecoalition.com/)
 ### Emergent Ventures
 * [Emergent Ventures COVID-19 Prize Fund](https://www.mercatus.org/features/mercatus-launches-prize-fund-combat-covid-19)
 ***
@@ -121,6 +115,14 @@ This is, of course, in addition to their increased work delivering groceries to 
 * To Track Virus and support global healthcare systems, Palantir is offering its services to hospitals to [support real-time reporting of critical data](https://medium.com/palantir/automating-the-covid-persons-under-investigation-form-883fba2740c8?source=friends_link&sk=6555f0e375481bc04d764a4a9ddda561).
 ### Twitter
 * [Twitter, Facebook, And Instagram Are Tackling The Coronavirus fake news Problem](https://www.forbes.com/sites/bernardmarr/2020/03/27/finding-the-truth-about-covid-19-how-facebook-twitter-and-instagram-are-tackling-fake-news/#69399ae61977) As the crisis developed, Twitter stepped up its use of machine learning algorithms to detect the spread of false information and ensure users searching for information on the virus are shown reliable and authoritative sources such as the World Health Organization or national health agencies. In-house, the company will help all employees cover expenses for setting up home offices. Contractors, vendors and hourly workers who cannot work from home will continue to be paid for their standard working hours while the work-from-home policy is in effect. Twitter also said it will cover additional daycare expenses parents may have if their usual daycares close due to COVID-19.
+***
+## Other Resources
+### Harvard Belfer Center
+* [Belfer Center COVID-19 Digital Resources](https://www.belfercenter.org/publication/covid-19-digital-resources)
+### Open PPE Project
+* [Open PPE](https://t.co/9EKtuzQkLF?amp=1). Design & manufacture Personal Protective Equipment.
+### National PPE Coalition
+* [National PPE Coalition](https://www.ppecoalition.com/)
 
 ***
 
