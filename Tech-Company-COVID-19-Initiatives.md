@@ -12,6 +12,9 @@ Here at Lincoln, we believe technologists and innovators have an important role 
 * [Emergent Ventures COVID-19 Prize Fund](https://www.mercatus.org/features/mercatus-launches-prize-fund-combat-covid-19)
 ***
 ## Free Services
+### Airbnb
+* Airbnb in collaboration with the U.S. Small Business Association has allowed for Airbnb hosts to apply for [Coronavirus (COVID-19): Small Business](https://www.sba.gov/page/coronavirus-covid-19-small-business-guidance-loan-resources) as part of the U.S. Coronavirus Stimulus bill. Airbnb has announced it will [provide free housing for 100,000 coronavirus responders](https://news.airbnb.com/free-places-to-stay-for-medics-and-caregivers-fighting-coronavirus-in-france/?_ga=2.146342068.1827162889.1585846209-1117842830.1585846209) around the world and [will allocate $250 million ](https://www.airbnb.com/resources/hosting-homes/a/250m-to-support-hosts-impacted-by-cancellations-165) to help offset losses by hosts around the world whose guests have canceled bookings.
+
 ### Amazon
 * Amazon created a $5million relief fund for small businesses near Seattle's South Lake Union and Regrade neighborhoods. [Click here](https://amazonsmallbusinessrelief.force.com/SelfRegisterPage) to apply for grant funding consideration. Amazon also contributed $1 million to a new Seattle Foundation fund to complement the work of public health officials and expand the local capacity to address the outbreak as efficiently as possible Amazon Music and Amazon Devices are working with [Musicians on Call](https://www.musiciansoncall.org/) to bring streaming music to hospital patients. While in-person visits are on hold due to the COVID-19 pandemic, patients are able to stream Amazon Music Unlimited for free, on donated Fire 7 tablets
 ### Allo Communications
